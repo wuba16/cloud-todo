@@ -1,7 +1,33 @@
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Cloud To-Do App
 
+A real-time task manager with user authentication and cloud sync.
+
+## Live Demo
+[](https://cloud-todo-nine.vercel.app)
+
+## Features
+- Email/password authentication (Sign up, Login, Logout)
+- Add, edit, delete, and complete tasks
+- Real-time sync across devices via Firestore
+- Secure — users can only access their own tasks
+- Responsive design (desktop and mobile)
+
+## Tech Stack
+- **Frontend:** React.js
+- **Auth:** Firebase Authentication
+- **Database:** Firebase Firestore (real-time)
+- **Hosting:** Vercel / Firebase Hosting
+
+## Run Locally
+1. Clone the repo : `git clone https://github.com/wuba16/cloud-todo`
+2. install dependencies : `npm install`
+3. Create `.env` file with your Firebase config keys
+4. start app : `npm start`
+
+   
 ## Available Scripts
 
 In the project directory, you can run:
